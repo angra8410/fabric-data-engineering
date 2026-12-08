@@ -463,5 +463,235 @@
       "relevant": false,
       "error": "Error calling model 'gemini-3.6-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h22m59.928066422s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22979s'}]}}"
     }
+  },
+  {
+    "title": "Exclusivo | El pasado paramilitar de Fernando Garcés, el lobista de Petro en la sombra que mandaba en Presidencia | El Colombiano - El Colombiano",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEtoMUJWeThCQWgxZEFrSXU5TF83OEoxNjVjTUtGa2tNQ1RmX2ZWSzdHNXd6a0RFdkRlTml1bGFCbFBRR1Vhbk5LS3Vma2ZIeGt3STZ6b0ZkY2t3V01Fd2Z0QnFoU3BBdXJXa3BEb1otZUlFZ0kyS0lSdGk4WWw4ak1Ddno1UHRSaDFyc3BIVFc2TUk1bmZPNkhRWkN3XzB6SXZXZ2hxMWh4UdIBrwFBVV95cUxNMUl4SndiLXhSUmlEZW1rTzZqb3pQeEJ2RVBTZTRyMGdhRjdlRzk3aEZpcVlZQ09iOWhESzh1RGtqNnZ3bllEcTVBNlVZbWotaS10Q1RoSGRta0hzR0o2bmVhUkt1dC1HSnF5bFp1aVBPY0hZV1JVVmF3VVlLSm1LellvMGRMbUtZdXY2WE9qcmdPRlF4NjJHX0piTk40S2RvaXVmempGYmRsdnd2eWdn?oc=5",
+    "source": "El Colombiano",
+    "published_at": "2026-12-06T10:12:01+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEtoMUJWeThCQWgxZEFrSXU5TF83OEoxNjVjTUtGa2tNQ1RmX2ZWSzdHNXd6a0RFdkRlTml1bGFCbFBRR1Vhbk5LS3Vma2ZIeGt3STZ6b0ZkY2t3V01Fd2Z0QnFoU3BBdXJXa3BEb1otZUlFZ0kyS0lSdGk4WWw4ak1Ddno1UHRSaDFyc3BIVFc2TUk1bmZPNkhRWkN3XzB6SXZXZ2hxMWh4UdIBrwFBVV95cUxNMUl4SndiLXhSUmlEZW1rTzZqb3pQeEJ2RVBTZTRyMGdhRjdlRzk3aEZpcVlZQ09iOWhESzh1RGtqNnZ3bllEcTVBNlVZbWotaS10Q1RoSGRta0hzR0o2bmVhUkt1dC1HSnF5bFp1aVBPY0hZV1JVVmF3VVlLSm1LellvMGRMbUtZdXY2WE9qcmdPRlF4NjJHX0piTk40S2RvaXVmempGYmRsdnd2eWdn?oc=5\" target=\"_blank\">Exclusivo | El pasado paramilitar de Fernando Garcés, el lobista de Petro en la sombra que mandaba en Presidencia | El Colombiano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Colombiano</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Una investigación periodística revela el supuesto pasado paramilitar de Fernando Garcés. A Garcés se le señala de actuar como un influyente lobista en la sombra dentro del gobierno del presidente Gustavo Petro.",
+      "topics": [
+        "política",
+        "paramilitarismo",
+        "gobierno"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "¿Se acabó el teflón de Petro?, por Marisol Gómez - CAMBIO Colombia",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm1ydEhNMDhsWGNxMzZOeWVBM3FEczNNVlp1VTNkQkYzRjgwV21DM3pJVWJwd1FKTUpkc0FOM3ByU0tsTFV1b3p4MHBSa2I2TnlZeHFIVGh0WHZTVVkzbVMyLTNvcmM2UDc4d2Nqc2t3S3BGSnowZEEybHp1TnNjbk45QVF0cU91anJSUXVMX1Q?oc=5",
+    "source": "CAMBIO Colombia",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm1ydEhNMDhsWGNxMzZOeWVBM3FEczNNVlp1VTNkQkYzRjgwV21DM3pJVWJwd1FKTUpkc0FOM3ByU0tsTFV1b3p4MHBSa2I2TnlZeHFIVGh0WHZTVVkzbVMyLTNvcmM2UDc4d2Nqc2t3S3BGSnowZEEybHp1TnNjbk45QVF0cU91anJSUXVMX1Q?oc=5\" target=\"_blank\">¿Se acabó el teflón de Petro?, por Marisol Gómez</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CAMBIO Colombia</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "La columnista Marisol Gómez examina si la capacidad del presidente Gustavo Petro para superar controversias y crisis políticas está llegando a su fin. El texto reflexiona sobre el desgaste en la imagen del mandatario y los crecientes desafíos de su administración.",
+      "topics": [
+        "política",
+        "gobierno"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Giro en Colpensiones con el presidente Abelardo De La Espriella: Gobierno notifica cambio a millones de afiliados - RED+ Noticias",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVTBOSWtwT2RhZS1VcjhSYW1KSXU1b3hlWU50OHZHZlFsX1lzWTc0dC1OTjRETEV1MVZBNXp3S0xyQ1dfUW5JdEtiQVdPanBYbnFwV280ay1yS0tSc2V5XzBYQ09KSDZCZFJjNk95RGJycVUyM3FNck1FUktNYW45S0ROUTc1MlZMTnMtQ1Rrbk9yUTMyclRSVVdyZHAwc2U2TjduYUF5U0x5QlQyNFp0VUpjQXpLNDFZYVFUenBkYWxPa09TaHZ5WVhOUUx5RTNtLUNSdnREcHRVcmJ0TGlDalVQaGZ0V3JlRTJjZ3VfcGNRQlho?oc=5",
+    "source": "RED+ Noticias",
+    "published_at": "2026-12-05T13:25:28+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVTBOSWtwT2RhZS1VcjhSYW1KSXU1b3hlWU50OHZHZlFsX1lzWTc0dC1OTjRETEV1MVZBNXp3S0xyQ1dfUW5JdEtiQVdPanBYbnFwV280ay1yS0tSc2V5XzBYQ09KSDZCZFJjNk95RGJycVUyM3FNck1FUktNYW45S0ROUTc1MlZMTnMtQ1Rrbk9yUTMyclRSVVdyZHAwc2U2TjduYUF5U0x5QlQyNFp0VUpjQXpLNDFZYVFUenBkYWxPa09TaHZ5WVhOUUx5RTNtLUNSdnREcHRVcmJ0TGlDalVQaGZ0V3JlRTJjZ3VfcGNRQlho?oc=5\" target=\"_blank\">Giro en Colpensiones con el presidente Abelardo De La Espriella: Gobierno notifica cambio a millones de afiliados</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RED+ Noticias</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Gobierno de Colombia notificó un cambio significativo que afectará a millones de afiliados a Colpensiones. La medida está relacionada con ajustes en la gestión de la entidad pensional estatal. El anuncio impacta el sistema de pensiones y a los cotizantes del país.",
+      "topics": [
+        "pensiones",
+        "gobierno",
+        "economía"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Gustavo Petro anuncia que buscará volver a la Presidencia en 2034: “Si el pueblo quiere” - Revista Semana",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVDZxQjNMQWJQMnhqX01oT05SalVDVlp3dGpqaktPS1kxOVMtX1luOC1sTVY3aDh6VFh0NTVlT1hiRWJDMGN4YmtSd0U0Q3NvdE1Cck1kUDlfRUJibkNiZXMwZUdOTm91YXNMSWlXaVhIM2RjdDQwSUJwY3Z0M1RtWGVDQmo3VlNWN2xSaExOMExxNThpRThfalR3QjN5WDRNRjN0VWZtRExoWS1PUDJFYlJWeVJ3dERURV90RVYyM2llajgxX01obzh1ZC1SY03SAdQBQVVfeXFMT0lyWGQ2X1dzaUJ3UzExS0otTjlXQXpEOUJ4dGJ0enRuSXdDRlQ4dWFzZjM4SnQ2S2d6QTZCVDRDQ2FUbXZXRFJ3VUVDeG5JQWhWY3dNZEhiR19KNkdTQzJzV2s1WFJQbGNqdGFheVdITXNhWXUwZjhCVmJXdXRhRnZfTVVxc3pjWnpPQ1R3UWVsOVVpclJzYjY2dlhtQ09oeTNCMlFLcmMyUGVFaE80cmJyODhITW5QcFRRendXdXRfVjhvcWZQMzhmRlZYSGFZaW1NN3Q?oc=5",
+    "source": "Revista Semana",
+    "published_at": "2026-12-06T14:39:29+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOVDZxQjNMQWJQMnhqX01oT05SalVDVlp3dGpqaktPS1kxOVMtX1luOC1sTVY3aDh6VFh0NTVlT1hiRWJDMGN4YmtSd0U0Q3NvdE1Cck1kUDlfRUJibkNiZXMwZUdOTm91YXNMSWlXaVhIM2RjdDQwSUJwY3Z0M1RtWGVDQmo3VlNWN2xSaExOMExxNThpRThfalR3QjN5WDRNRjN0VWZtRExoWS1PUDJFYlJWeVJ3dERURV90RVYyM2llajgxX01obzh1ZC1SY03SAdQBQVVfeXFMT0lyWGQ2X1dzaUJ3UzExS0otTjlXQXpEOUJ4dGJ0enRuSXdDRlQ4dWFzZjM4SnQ2S2d6QTZCVDRDQ2FUbXZXRFJ3VUVDeG5JQWhWY3dNZEhiR19KNkdTQzJzV2s1WFJQbGNqdGFheVdITXNhWXUwZjhCVmJXdXRhRnZfTVVxc3pjWnpPQ1R3UWVsOVVpclJzYjY2dlhtQ09oeTNCMlFLcmMyUGVFaE80cmJyODhITW5QcFRRendXdXRfVjhvcWZQMzhmRlZYSGFZaW1NN3Q?oc=5\" target=\"_blank\">Gustavo Petro anuncia que buscará volver a la Presidencia en 2034: “Si el pueblo quiere”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista Semana</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El presidente Gustavo Petro anunció su intención de volver a aspirar a la Presidencia de Colombia en el año 2034 si el pueblo lo apoya. Sus declaraciones proyectan su aspiración política a largo plazo tras finalizar su actual periodo de gobierno.",
+      "topics": [
+        "política",
+        "elecciones",
+        "gobierno"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Fiscalía General de Colombia inicia investigación contra ex presidente Petro por presunta “instigación a delinquir” - El Informador Venezuela",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQemZFZHhfUE1zMDlvT3U3V0ZpNVI5OWstZHg0TElzSjNIQVd2QnJlRG40NFlEb0xwN3JBT1NuOXd6ejdTQ3Z2T2c3VkVPYnFWUV9EQ3pMVGFXSVJIVEQ5TXpFWEV0elJjQzVJeHlPQ1lieC11Y1pSSW4wdjltRlNxOXBqMVplSTE1ZVNZeU1lOGdsckhZTjBqSmlrQm1yT3I3RHZXcmh3ak9IYXg4SDZNTXFoeGxRbXlDX09Lbm5RUlc4VDBJa242bTE5MHg5S1VCeFZ0cU5ZdmxQbUlhOXFCNjlwTXRTZl9hQ3JlRV9XQ0w2OWlQ?oc=5",
+    "source": "El Informador Venezuela",
+    "published_at": "2026-12-08T10:25:05+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQemZFZHhfUE1zMDlvT3U3V0ZpNVI5OWstZHg0TElzSjNIQVd2QnJlRG40NFlEb0xwN3JBT1NuOXd6ejdTQ3Z2T2c3VkVPYnFWUV9EQ3pMVGFXSVJIVEQ5TXpFWEV0elJjQzVJeHlPQ1lieC11Y1pSSW4wdjltRlNxOXBqMVplSTE1ZVNZeU1lOGdsckhZTjBqSmlrQm1yT3I3RHZXcmh3ak9IYXg4SDZNTXFoeGxRbXlDX09Lbm5RUlc4VDBJa242bTE5MHg5S1VCeFZ0cU5ZdmxQbUlhOXFCNjlwTXRTZl9hQ3JlRV9XQ0w2OWlQ?oc=5\" target=\"_blank\">Fiscalía General de Colombia inicia investigación contra ex presidente Petro por presunta “instigación a delinquir”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Informador Venezuela</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "La Fiscalía General de Colombia ha iniciado una investigación contra Gustavo Petro por la presunta comisión del delito de instigación a delinquir. El proceso judicial genera un nuevo foco de tensión política en el país.",
+      "topics": [
+        "justicia",
+        "política"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Colombia.- De la Espriella celebra el fracaso de un \"atentado terrorista\" de las FARC en el sureste de Colombia - Notimérica",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTWlaalJjRkVJSE5SLXROOG5Rd1QtTGpxUlI3ZnhTUzhLZHp5elE4ZldXcTZBX2l5dWJJOGRVLVU1aGJ4Y25LLTZoM1ZLSUJhRlNqUEhfNkQxXzVEWjZ6dzViRVVIaWFoYkhkWnRQallwOEktWVN1c2UtQ2txRWExTTNZd1ZIbzU5WjlHUXduQUNGQVk1anZhak1QQTFNdEE4WC15OXR0S2h2SGgwWFJ2S0dxR0d1VGxjSkhjRkVNRXgwaGpSQUVfZFRXa2IyemJTRzlkZkhlTQ?oc=5",
+    "source": "Notimérica",
+    "published_at": "2026-12-08T15:34:46+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTWlaalJjRkVJSE5SLXROOG5Rd1QtTGpxUlI3ZnhTUzhLZHp5elE4ZldXcTZBX2l5dWJJOGRVLVU1aGJ4Y25LLTZoM1ZLSUJhRlNqUEhfNkQxXzVEWjZ6dzViRVVIaWFoYkhkWnRQallwOEktWVN1c2UtQ2txRWExTTNZd1ZIbzU5WjlHUXduQUNGQVk1anZhak1QQTFNdEE4WC15OXR0S2h2SGgwWFJ2S0dxR0d1VGxjSkhjRkVNRXgwaGpSQUVfZFRXa2IyemJTRzlkZkhlTQ?oc=5\" target=\"_blank\">Colombia.- De la Espriella celebra el fracaso de un \"atentado terrorista\" de las FARC en el sureste de Colombia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notimérica</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El abogado y político Abelardo de la Espriella celebró el fracaso de un intento de atentado terrorista atribuido a las disidencias de las FARC en el sureste del país. El evento evidencia los continuos desafíos de seguridad que enfrenta la nación frente a los grupos armados ilegales.",
+      "topics": [
+        "seguridad",
+        "conflicto armado",
+        "orden público"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "BBC News Mundo. . 🇨🇴 Jornada ceremonial en Colombia\n\nAbelardo de la Espriella se posesionó como nuevo presidente del país sudamericano.\n\n🤳 José Carlos, corresponsal en Colombia, te destaca 3 momentos del día\n\n#bbcmundo #delaespriella #colombia - Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmV6TzdaRDdOMGgxVFBLeUxGQ3hvX1BwdVdyRUZLalowUm55b0hSNndWMC1JQTk2dHJpRlRYYVJtblFBcWlNdHdRbGJmazE5Tkd1RFdyQWZwSzJuMUZYZ0x3QWg5c1ZBb0tsLXhsRl9ZaDN1MzFCejFHd1UxRXlXLUdoRlFwcmZVYU1ZRDE4MElXdUEzT0QzcjItZG44Q2FUeERzbmFFMmVVekx0UngyMlZMNnAyTDM1RnBRVkNhczdZOW53azhfSG9qSlFBUkphcFhuT29STkxtdFFxWmxB?oc=5",
+    "source": "Facebook",
+    "published_at": "2026-08-07T07:00:00+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmV6TzdaRDdOMGgxVFBLeUxGQ3hvX1BwdVdyRUZLalowUm55b0hSNndWMC1JQTk2dHJpRlRYYVJtblFBcWlNdHdRbGJmazE5Tkd1RFdyQWZwSzJuMUZYZ0x3QWg5c1ZBb0tsLXhsRl9ZaDN1MzFCejFHd1UxRXlXLUdoRlFwcmZVYU1ZRDE4MElXdUEzT0QzcjItZG44Q2FUeERzbmFFMmVVekx0UngyMlZMNnAyTDM1RnBRVkNhczdZOW53azhfSG9qSlFBUkphcFhuT29STkxtdFFxWmxB?oc=5\" target=\"_blank\">BBC News Mundo. . 🇨🇴 Jornada ceremonial en Colombia\n\nAbelardo de la Espriella se posesionó como nuevo presidente del país sudamericano.\n\n🤳 José Carlos, corresponsal en Colombia, te destaca 3 momentos del día\n\n#bbcmundo #delaespriella #colombia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Abelardo de la Espriella se posesionó como el nuevo presidente de Colombia en una jornada ceremonial. La cobertura periodística destacó tres momentos clave acontecidos durante el día de la toma de posesión.",
+      "topics": [
+        "política",
+        "gobierno"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Colombia.- De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC - Notimérica",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS01TF9CdkVxb0FpTlZGeTR2Y1NDZlNJblVfVFY0TGZOWU1mUDJwcU9GbWJpZ3ZZZFdTTWliQmZlaHg3dDNBUGtjQzhmNmRCcW9UQzZqbXBmbkVPSHVNU01KU1FZMFhZSW5oNzIteFlWeHo2SHlqTlROdFRjVk56VGhsZWRMTzZCRkgxUFdjVzZKT3ByUlRmSk9vUUtwOVZUU1NGMnZSWE9BUnBGYk5vRENsbEN6RGI2NXZaX01xWWNXQmtfN0dIN1BZd3FHalBaUzNxQjc0U3RUZw?oc=5",
+    "source": "Notimérica",
+    "published_at": "2026-12-08T06:44:34+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS01TF9CdkVxb0FpTlZGeTR2Y1NDZlNJblVfVFY0TGZOWU1mUDJwcU9GbWJpZ3ZZZFdTTWliQmZlaHg3dDNBUGtjQzhmNmRCcW9UQzZqbXBmbkVPSHVNU01KU1FZMFhZSW5oNzIteFlWeHo2SHlqTlROdFRjVk56VGhsZWRMTzZCRkgxUFdjVzZKT3ByUlRmSk9vUUtwOVZUU1NGMnZSWE9BUnBGYk5vRENsbEN6RGI2NXZaX01xWWNXQmtfN0dIN1BZd3FHalBaUzNxQjc0U3RUZw?oc=5\" target=\"_blank\">Colombia.- De la Espriella anuncia la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notimérica</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Se informó sobre la muerte de un antiguo cabecilla del Frente 36 de las disidencias de las FARC en Colombia. El hecho se enmarca en el desarrollo de las operaciones y acciones de seguridad del Estado contra grupos armados ilegales.",
+      "topics": [
+        "seguridad",
+        "conflicto armado"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Colombia reafirma su compromiso con la protección de los ecosistemas marinos - Ministerio de Relaciones Exteriores de Colombia",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSU9MSnlNSW00SkRRMUw3NEl0MFRrdGp3TDRIcmwwYXBhV05pUTJGMWlQOGlPTjlscnYycVNxcVhlRnRoZE1GWExDTWJJVVRmMV8tdVpyTFJJaWhMMUNIMHA5NWgyU04tTWk4Vkh2TldlWU9wNUZ5VXR3WHcxU2pCY0I2ckVCLXk5UWFXQk9ZSWU5aFhnQlUtV25PRXR1Ym1DYTZuOGVlSkhKVzIyWVRVSlMzZ0QxMHZCN0g0NFN0Vk1qVVhRWXhvT0RfYw?oc=5",
+    "source": "Ministerio de Relaciones Exteriores de Colombia",
+    "published_at": "2026-12-08T14:11:45+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOSU9MSnlNSW00SkRRMUw3NEl0MFRrdGp3TDRIcmwwYXBhV05pUTJGMWlQOGlPTjlscnYycVNxcVhlRnRoZE1GWExDTWJJVVRmMV8tdVpyTFJJaWhMMUNIMHA5NWgyU04tTWk4Vkh2TldlWU9wNUZ5VXR3WHcxU2pCY0I2ckVCLXk5UWFXQk9ZSWU5aFhnQlUtV25PRXR1Ym1DYTZuOGVlSkhKVzIyWVRVSlMzZ0QxMHZCN0g0NFN0Vk1qVVhRWXhvT0RfYw?oc=5\" target=\"_blank\">Colombia reafirma su compromiso con la protección de los ecosistemas marinos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ministerio de Relaciones Exteriores de Colombia</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Ministerio de Relaciones Exteriores de Colombia reafirmó el compromiso del Gobierno con la protección y conservación de los ecosistemas marinos. La declaración resalta las acciones del país para promover la sostenibilidad y la preservación de la biodiversidad marina.",
+      "topics": [
+        "medio ambiente",
+        "relaciones exteriores",
+        "sostenibilidad"
+      ],
+      "sentiment": "positivo"
+    }
+  },
+  {
+    "title": "Gobierno anuncia ofensiva militar contra organizaciones criminales en Colombia - HSB Noticias",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaV9uRGk3bFY0MjI4amdGVm1vQ3oyeUN3dkJNNVhyZWFWTURXNU8wRkdHYU5RUjZKRm4xY0hLZ3h5VkNYeXpsXzlRT3pYZ011Ukx1bS0yTjVibUwxTlNkbGkzd3NlNVZDRGhmWVp5d0NWNlRrTzZnTHJ4V1UwNUNSMUJTTTM4WW1kanNLZmtLVlAyT0diMVpVaTlmNDZsSHdhUWFEZlhKaXRnMXVmS2VFLQ?oc=5",
+    "source": "HSB Noticias",
+    "published_at": "2026-12-08T17:12:14+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOaV9uRGk3bFY0MjI4amdGVm1vQ3oyeUN3dkJNNVhyZWFWTURXNU8wRkdHYU5RUjZKRm4xY0hLZ3h5VkNYeXpsXzlRT3pYZ011Ukx1bS0yTjVibUwxTlNkbGkzd3NlNVZDRGhmWVp5d0NWNlRrTzZnTHJ4V1UwNUNSMUJTTTM4WW1kanNLZmtLVlAyT0diMVpVaTlmNDZsSHdhUWFEZlhKaXRnMXVmS2VFLQ?oc=5\" target=\"_blank\">Gobierno anuncia ofensiva militar contra organizaciones criminales en Colombia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HSB Noticias</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Gobierno de Colombia anunció el despliegue de una ofensiva militar contra organizaciones criminales en el país. La estrategia busca reforzar la seguridad territorial y combatir la presencia de grupos armados ilegales.",
+      "topics": [
+        "seguridad",
+        "defensa",
+        "conflicto armado"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Colombia sitúa su relación con la Unión Europea como prioridad estratégica - América Económica",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRGMwZWFGZDV5dEhxeWhwa0VDVkhjdGhrclpXLXRpbWtiWjZ2ZkZwN3FyeXVsdm1YWXVIUVAyd3owd2lpSXVFMzhfSFhRX3hjRGc1RTRaX2RBNWswOXZwYWxmMGhJY3VFRHlwbWdmZG9IaHYyb280Y19zQnBNZHRTZi1SR3k5LTAyM2o5b1lYNDdidnNTbGdn0gGcAUFVX3lxTE8yZDI0YXREeVVQb01FUVdNRndDNURUZlZJcGxlbk9WLW1FZE40MmFvOWlhUkV1em5kN3BaZEExZDJ1al9oWEExQ3pSaUlHRnlacXZZSmxfcnhFdDVQZnlwQTZGa0pxNktuVHRWZGpTS3V3R1lFM25tMXY3VDRmaWwwT0dmSWJiMkdsYjFwWW1BYk0wclZSWHpRbUptQQ?oc=5",
+    "source": "América Económica",
+    "published_at": "2026-12-08T22:10:39+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNRGMwZWFGZDV5dEhxeWhwa0VDVkhjdGhrclpXLXRpbWtiWjZ2ZkZwN3FyeXVsdm1YWXVIUVAyd3owd2lpSXVFMzhfSFhRX3hjRGc1RTRaX2RBNWswOXZwYWxmMGhJY3VFRHlwbWdmZG9IaHYyb280Y19zQnBNZHRTZi1SR3k5LTAyM2o5b1lYNDdidnNTbGdn0gGcAUFVX3lxTE8yZDI0YXREeVVQb01FUVdNRndDNURUZlZJcGxlbk9WLW1FZE40MmFvOWlhUkV1em5kN3BaZEExZDJ1al9oWEExQ3pSaUlHRnlacXZZSmxfcnhFdDVQZnlwQTZGa0pxNktuVHRWZGpTS3V3R1lFM25tMXY3VDRmaWwwT0dmSWJiMkdsYjFwWW1BYk0wclZSWHpRbUptQQ?oc=5\" target=\"_blank\">Colombia sitúa su relación con la Unión Europea como prioridad estratégica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">América Económica</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Colombia ha definido su relación con la Unión Europea como una prioridad estratégica dentro de su agenda internacional. Esta postura busca fortalecer la cooperación bilateral y consolidar los lazos diplomáticos y comerciales con el bloque europeo.",
+      "topics": [
+        "relaciones internacionales",
+        "política exterior",
+        "comercio"
+      ],
+      "sentiment": "positivo"
+    }
+  },
+  {
+    "title": "Masacres en Palmira y Tibú: Colombia registra 114 masacres en 2026, 33 durante el Gobierno de De La Espriella - Análisis Urbano",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWhsakMwSHRZSFA4WDl3OVY2WXRkMEREU3RzNUFMSXdub0NhNXdVVEY3ZkJ1M0ZtMk9RUHZxY1p1YVJIaWdkemVjcjhSMkYtTmoxRWZCa05tMjZObXZ2Nk1oaWdfeWJTZDZldTFTX09mejhRWGJhZHRDU2NaY293dDdhRE81eGtqTm1tNEdteUdwcklHU0ZvalFmQ2RIV2I2NkFuY3F3R0pFYXAzRGpsVzhvOEVTbVhYMXlRalotNG8wY2NCNE5Ic3cyYTBWY1dlcUh3SG9fRUNEQQ?oc=5",
+    "source": "Análisis Urbano",
+    "published_at": "2026-12-08T19:01:00+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWhsakMwSHRZSFA4WDl3OVY2WXRkMEREU3RzNUFMSXdub0NhNXdVVEY3ZkJ1M0ZtMk9RUHZxY1p1YVJIaWdkemVjcjhSMkYtTmoxRWZCa05tMjZObXZ2Nk1oaWdfeWJTZDZldTFTX09mejhRWGJhZHRDU2NaY293dDdhRE81eGtqTm1tNEdteUdwcklHU0ZvalFmQ2RIV2I2NkFuY3F3R0pFYXAzRGpsVzhvOEVTbVhYMXlRalotNG8wY2NCNE5Ic3cyYTBWY1dlcUh3SG9fRUNEQQ?oc=5\" target=\"_blank\">Masacres en Palmira y Tibú: Colombia registra 114 masacres en 2026, 33 durante el Gobierno de De La Espriella</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Análisis Urbano</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Colombia registra un total de 114 masacres en lo que va del año 2026, de las cuales 33 han ocurrido durante el gobierno de De La Espriella. Entre los hechos más recientes reportados se encuentran las masacres ocurridas en Palmira y Tibú.",
+      "topics": [
+        "seguridad",
+        "conflicto armado",
+        "derechos humanos"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Gobierno traslada a 1.090 reclusos desde centros transitorios y refuerza control en cárceles - Infobae",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXNiQnBJWmpYWTZPNDZJejdfVGtqUy1DUzU2a0tNNWJqa3ViYUpUb0JBNWNEdWJEbzJmd3JIUklpZHdDYjNvTmZhRGZwcWg0cVROOG5PVmxOWXc0Q0VvVl92cFpvUG1icUJLMTZBWjBBbVpFUFpyeEVTVlZCZ1dVZDdBWUJfNXA2a2h0NkIwc2FFVTU4N0VRZjNpdVJNeFFpQVNsWlJlTFlCcVVPT1hrUUl2dWN5bGhFMDZ2WUFfUEdLYlRlMmp2Z05jRFB3dXZSclHSAewBQVVfeXFMTnlDRFN0aGZhdjhHbzdyTVN1aHNqTlNrRV9BN1pGSkRXZFlsU1JfZGlWQlNHM2V3MVJoZDFhNU5Ia0kyNzlYUmp3ZElab0dTcG9BMEMzSkFoUEJFQjh1ZGZRUVRBcU5mMmE1OVI3XzhmLVZmdnN0UjlucW9URnphWGhBcllVeG1GZ0dOeDNIZnlKOXl6UDFiN3VoQUVwYkdDZU55ZVVPT0ZFc0V0eWp3Ujh1aGpSVGttNDlmYnJpc2pmV0RaOWpyZEpuTUlZcHBzd3VnN0tsU0E4UkljREg5TXFQYVRZN1EtWVhqWUU?oc=5",
+    "source": "Infobae",
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXNiQnBJWmpYWTZPNDZJejdfVGtqUy1DUzU2a0tNNWJqa3ViYUpUb0JBNWNEdWJEbzJmd3JIUklpZHdDYjNvTmZhRGZwcWg0cVROOG5PVmxOWXc0Q0VvVl92cFpvUG1icUJLMTZBWjBBbVpFUFpyeEVTVlZCZ1dVZDdBWUJfNXA2a2h0NkIwc2FFVTU4N0VRZjNpdVJNeFFpQVNsWlJlTFlCcVVPT1hrUUl2dWN5bGhFMDZ2WUFfUEdLYlRlMmp2Z05jRFB3dXZSclHSAewBQVVfeXFMTnlDRFN0aGZhdjhHbzdyTVN1aHNqTlNrRV9BN1pGSkRXZFlsU1JfZGlWQlNHM2V3MVJoZDFhNU5Ia0kyNzlYUmp3ZElab0dTcG9BMEMzSkFoUEJFQjh1ZGZRUVRBcU5mMmE1OVI3XzhmLVZmdnN0UjlucW9URnphWGhBcllVeG1GZ0dOeDNIZnlKOXl6UDFiN3VoQUVwYkdDZU55ZVVPT0ZFc0V0eWp3Ujh1aGpSVGttNDlmYnJpc2pmV0RaOWpyZEpuTUlZcHBzd3VnN0tsU0E4UkljREg5TXFQYVRZN1EtWVhqWUU?oc=5\" target=\"_blank\">Gobierno traslada a 1.090 reclusos desde centros transitorios y refuerza control en cárceles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infobae</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Gobierno colombiano realizó el traslado de 1.090 personas privadas de la libertad desde centros de detención transitoria hacia establecimientos penitenciarios. La medida busca reducir el hacinamiento en estaciones de policía y Unidades de Reacción Inmediata (URI). Asimismo, las autoridades reforzaron las medidas de control y seguridad dentro del sistema carcelario del país.",
+      "topics": [
+        "seguridad",
+        "justicia",
+        "carcelario"
+      ],
+      "sentiment": "neutral"
+    }
   }
 ]

@@ -436,5 +436,221 @@
       "relevant": false,
       "error": "Error calling model 'gemini-3.6-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1h57m58.681166196s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.6-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '7078s'}]}}"
     }
+  },
+  {
+    "title": "Las peleas entre los líderes de la derecha colombiana se intensifican tras sus disputas en la agenda económica - EL PAÍS",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGJLNU1nbzFEQ3FTR1lhYmdPYWxnU3phaXhNV3puS3NFS2ZCNWM2SGNzMGJzZWJkT3ExeFd3UUp3VEg4YmRIRGZ3MHdEODMxVzR3VUNRMWtiRUltbkNha3FYVXJ6cHA3NFRadUx5d3BnLTZvaFVza05jczF3ZHl1NHh2N2ZBV2pqMDZFYWEwQnNvb05oMU9FUWhVejNEYzA5UVpYMzJESGpNeVJIM3lwSldPOXhWMFZKUmRKUkFIWWlIakx1SGhEbVl0cEhJdktBMWx2M0FwLTloaU8waWpsUWZXWVRHTnJJWTRsLVVXTFBlU3RJ0gGIAkFVX3lxTE92dklWTFk4OTNkbnFSdjJ0OFplcm11OXF4N0c4RmpBYjZ0RzRaMWhYWkc1QVhSdzVXWV9uVVdpWjQyelRoajBZU1dEX1BwQzlPV0dWNHJtcFFzNTVDaUlTYlRkV1hvajZoSlU5SjZVX3dUeVR6MGkyMU9pWVBRT0czUHZwaDhzb09CLUZhNVEtcklCV3BqLTZVcjZzM0dnQkJQWFRCX252aDJPSDd1WWMwczJHdGZBX004bGl0QmpJTFk5TUM5ZUlTRTZzVUs1dDlyY2dBNXN5LXdpRWhwYnBXUlVPUlgxZTVTbERWZ2JHT1NXVDJHeDlqSW5rd20zLTZlOExvUGJUOA?oc=5",
+    "source": "EL PAÍS",
+    "published_at": "2026-12-14T09:30:00+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGJLNU1nbzFEQ3FTR1lhYmdPYWxnU3phaXhNV3puS3NFS2ZCNWM2SGNzMGJzZWJkT3ExeFd3UUp3VEg4YmRIRGZ3MHdEODMxVzR3VUNRMWtiRUltbkNha3FYVXJ6cHA3NFRadUx5d3BnLTZvaFVza05jczF3ZHl1NHh2N2ZBV2pqMDZFYWEwQnNvb05oMU9FUWhVejNEYzA5UVpYMzJESGpNeVJIM3lwSldPOXhWMFZKUmRKUkFIWWlIakx1SGhEbVl0cEhJdktBMWx2M0FwLTloaU8waWpsUWZXWVRHTnJJWTRsLVVXTFBlU3RJ0gGIAkFVX3lxTE92dklWTFk4OTNkbnFSdjJ0OFplcm11OXF4N0c4RmpBYjZ0RzRaMWhYWkc1QVhSdzVXWV9uVVdpWjQyelRoajBZU1dEX1BwQzlPV0dWNHJtcFFzNTVDaUlTYlRkV1hvajZoSlU5SjZVX3dUeVR6MGkyMU9pWVBRT0czUHZwaDhzb09CLUZhNVEtcklCV3BqLTZVcjZzM0dnQkJQWFRCX252aDJPSDd1WWMwczJHdGZBX004bGl0QmpJTFk5TUM5ZUlTRTZzVUs1dDlyY2dBNXN5LXdpRWhwYnBXUlVPUlgxZTVTbERWZ2JHT1NXVDJHeDlqSW5rd20zLTZlOExvUGJUOA?oc=5\" target=\"_blank\">Las peleas entre los líderes de la derecha colombiana se intensifican tras sus disputas en la agenda económica</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EL PAÍS</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Los sectores de la derecha en Colombia atraviesan crecientes disputas internas motivadas por diferencias alrededor de la agenda económica. Las tensiones entre sus principales figuras evidencia divisiones dentro de la oposición frente a los debates nacionales. Estas discrepancias dificultan la consolidación de una postura unificada frente al panorama político y legislativo.",
+      "topics": [
+        "política",
+        "economía",
+        "oposición"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TWi1kQ1VqTzQ0bms1WmhSUG14RWVSWml1Tmd2WEY4RFAwSnU5WEJKeE1OZVY0LXAyaVh5UHhmYzhiY0syT243MjFjbnhnMVNHN19aTkVjVzRXeGVk0gFiQVVfeXFMTTFRamVZdGlqWmh6Y0pQdFVDRnlpSG02ZldnY09INndsUkxhdnZydUR1dmhoTHhsYnNBOGh3MHVvc1V0N24wcFpfejVibmF1R2FIM1ozbFA0dDNlNGdBM2piRmc?oc=5",
+    "source": "BBC",
+    "published_at": "2026-12-16T18:43:22+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TWi1kQ1VqTzQ0bms1WmhSUG14RWVSWml1Tmd2WEY4RFAwSnU5WEJKeE1OZVY0LXAyaVh5UHhmYzhiY0syT243MjFjbnhnMVNHN19aTkVjVzRXeGVk0gFiQVVfeXFMTTFRamVZdGlqWmh6Y0pQdFVDRnlpSG02ZldnY09INndsUkxhdnZydUR1dmhoTHhsYnNBOGh3MHVvc1V0N24wcFpfejVibmF1R2FIM1ozbFA0dDNlNGdBM2piRmc?oc=5\" target=\"_blank\">Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El gobierno colombiano encabezado por De la Espriella ha tomado la decisión de romper relaciones diplomáticas con Cuba y Nicaragua. La medida representa un giro significativo en la política exterior y la diplomacia del país en la región.",
+      "topics": [
+        "relaciones internacionales",
+        "política exterior",
+        "diplomacia"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "El presidente de Colombia, Abelardo de la Espriella, rompe relaciones con Cuba y Nicaragua - El Mundo",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWFFQWM1TE1uMVVzNXlzejN5OXBweElXdHdyb3Fkc3BndlU5dXZkNTVjS3VYTHdXLTRSOEU5NXhWamZqb3gzTmdpbDJFdzJTWTZWbm9aQUhVT2xhMW5EZEU5WmE1akhBa0tkQUdCSTVtWkhvSzdGWklDRl92NzBWU1NaWdIBgwFBVV95cUxObkxscjMtaWJ4LWJpZndfNktmMmpHSy1VZms0bm96UDBmUWM5WXZ2NUNEdlFrdkJSdEpUM0NaOW9CdENadkZGdDJPeEFiMXZXSExtZmlHeXE2aVRjSVk2Q1Q3cjIzMWhuQmxuSUZkQU1QbGJDYTgza3dLekV1d215WXpKZw?oc=5",
+    "source": "El Mundo",
+    "published_at": "2026-12-16T12:22:30+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWFFQWM1TE1uMVVzNXlzejN5OXBweElXdHdyb3Fkc3BndlU5dXZkNTVjS3VYTHdXLTRSOEU5NXhWamZqb3gzTmdpbDJFdzJTWTZWbm9aQUhVT2xhMW5EZEU5WmE1akhBa0tkQUdCSTVtWkhvSzdGWklDRl92NzBWU1NaWdIBgwFBVV95cUxObkxscjMtaWJ4LWJpZndfNktmMmpHSy1VZms0bm96UDBmUWM5WXZ2NUNEdlFrdkJSdEpUM0NaOW9CdENadkZGdDJPeEFiMXZXSExtZmlHeXE2aVRjSVk2Q1Q3cjIzMWhuQmxuSUZkQU1QbGJDYTgza3dLekV1d215WXpKZw?oc=5\" target=\"_blank\">El presidente de Colombia, Abelardo de la Espriella, rompe relaciones con Cuba y Nicaragua</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Mundo</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El presidente de Colombia anunció la ruptura de las relaciones diplomáticas con Cuba y Nicaragua. Esta decisión marca un cambio significativo en la postura de política exterior de la nación.",
+      "topics": [
+        "política exterior",
+        "relaciones internacionales",
+        "diplomacia"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua - Euronews.com",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGE4ZzZpaWI1UzUzdXJJTkpDMEs0RWg5bzg3UGktSEJKaVNOMjNhbm9GVGR3N2pac1Y2dXVtdlF1ZmR5OTYycVRUeERlUnRaNy0wcElzOVZyWE9KOExLOVBWSFppMXlJazlGWjBwc0VrbExudjJDUWV4ZmNOa1RDb1dRNllUcjQzRVFoMmI5N1BfcDZEeHcxVTRLVUVvamRieTlPOTExbGxqOUFYbFVXbEtLX1Fqdl9oMUZGMU5jdjktWWs?oc=5",
+    "source": "Euronews.com",
+    "published_at": "2026-12-15T10:30:22+00:00",
+    "fetched_query": "presidente de Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGE4ZzZpaWI1UzUzdXJJTkpDMEs0RWg5bzg3UGktSEJKaVNOMjNhbm9GVGR3N2pac1Y2dXVtdlF1ZmR5OTYycVRUeERlUnRaNy0wcElzOVZyWE9KOExLOVBWSFppMXlJazlGWjBwc0VrbExudjJDUWV4ZmNOa1RDb1dRNllUcjQzRVFoMmI5N1BfcDZEeHcxVTRLVUVvamRieTlPOTExbGxqOUFYbFVXbEtLX1Fqdl9oMUZGMU5jdjktWWs?oc=5\" target=\"_blank\">Colombia rompe relaciones diplomáticas con Cuba y Nicaragua</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El gobierno de Colombia ha anunciado la ruptura de sus relaciones diplomáticas con Cuba y Nicaragua. La medida representa un cambio significativo en las relaciones exteriores de la nación sudamericana.",
+      "topics": [
+        "relaciones internacionales",
+        "política exterior",
+        "diplomacia"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Presidente Abelardo De la Espriella impartirá instrucciones directas a la misión de Colombia ante la ONU - ELHERALDO.CO",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVpraDJuVzBaYzZhaEFFUGFoZlR3TXpTV2Q5UElSQWY0YVBncDE5S1BGSlRrMHJhUTk3ZVdiMS0temVIS0hDV1FfVnJzX2VFZlRUS3l0RjAzZm1mUEJCNGNfOUUxWlJHRzlPcnNjYXduX3ZlbFRGWHkwQjd2cjZDRTRJTC1yTUxDREdmUl9pYXAtWW5MeWtTX0c2M1JTeGtBaUp3RWgxaERyS1NYeUVnWHB6NU5BTFIyM3lCbDZZLXhNNmZubHE4SFFzNkt0MnBTaE02czFPNk5IZ3FDVUNoWHYzVzfSAf8BQVVfeXFMT211TlBsRlhQQkJjZkJoZWRsazVoanQxa29YMnBCQVV2Y05IRGNxc2F3dUdrQ2ZfSnhvdVloNEdkcHJpUGxWdmk0dW9CUFdtM3JaV2V6dFVYdGVRU2JGNDVDVHJybjFQZTZoaWloU20wVVIyUFo5ZWtkQUhMdWE1bnQxb1ZUS2RFdFlsVkFvQWtoakNCblJJQUx6eUZRVEdvOHRJUXdYVThwQl9HdUx4RzFXRUZaZ2xKOVhrQWVhdVRvVDZuajY1OTRHSjZOYUsxdHU1QjJDeE9ibmZMUzVEMkRzSUY1VU1wQWVEbjQ5NkY3Wl8xSXMyaFZIRVBPMEtR?oc=5",
+    "source": "ELHERALDO.CO",
+    "published_at": "2026-12-16T03:40:32+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVpraDJuVzBaYzZhaEFFUGFoZlR3TXpTV2Q5UElSQWY0YVBncDE5S1BGSlRrMHJhUTk3ZVdiMS0temVIS0hDV1FfVnJzX2VFZlRUS3l0RjAzZm1mUEJCNGNfOUUxWlJHRzlPcnNjYXduX3ZlbFRGWHkwQjd2cjZDRTRJTC1yTUxDREdmUl9pYXAtWW5MeWtTX0c2M1JTeGtBaUp3RWgxaERyS1NYeUVnWHB6NU5BTFIyM3lCbDZZLXhNNmZubHE4SFFzNkt0MnBTaE02czFPNk5IZ3FDVUNoWHYzVzfSAf8BQVVfeXFMT211TlBsRlhQQkJjZkJoZWRsazVoanQxa29YMnBCQVV2Y05IRGNxc2F3dUdrQ2ZfSnhvdVloNEdkcHJpUGxWdmk0dW9CUFdtM3JaV2V6dFVYdGVRU2JGNDVDVHJybjFQZTZoaWloU20wVVIyUFo5ZWtkQUhMdWE1bnQxb1ZUS2RFdFlsVkFvQWtoakNCblJJQUx6eUZRVEdvOHRJUXdYVThwQl9HdUx4RzFXRUZaZ2xKOVhrQWVhdVRvVDZuajY1OTRHSjZOYUsxdHU1QjJDeE9ibmZMUzVEMkRzSUY1VU1wQWVEbjQ5NkY3Wl8xSXMyaFZIRVBPMEtR?oc=5\" target=\"_blank\">Presidente Abelardo De la Espriella impartirá instrucciones directas a la misión de Colombia ante la ONU</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ELHERALDO.CO</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El presidente Abelardo De la Espriella impartirá instrucciones directas a la misión diplomática de Colombia ante la Organización de las Naciones Unidas (ONU). La medida busca definir los lineamientos del gobierno colombiano ante el organismo internacional.",
+      "topics": [
+        "política exterior",
+        "diplomacia",
+        "gobierno"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Ola de violencia en Colombia deja 19 muertos, entre ellos militares y civiles - El Nuevo Herald",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2sya2JId054dEsxX0J6a3dLTFJlR1NJeU01dXZuUGhDOThBUFRoUXRIYnBPVGtGREpIcVpCQUNDa2NwTXVsbGt5T2ZrYTBlbnZSNm82T1BsMWZEMmdkVnBaSTVHbHRQbE9USWQ1TG5SSUU1SFA0eVJNOTNaS0p0VjZkOVZHcnpndEplOXo2THDSAZABQVVfeXFMTVM5REw2LUFINkZNcVFvaTVNTElDWG1ueE93eHRiY2l2VnRZT1JOeExtaERCZEJOV2hoTGh1dWZ6TDBXUnY0REY5ay15a05ENnp4TXE1cmsyZnJNaktlVVdxWS1wVmJaZVlYc3psaGRfUDBJSHhKaVVuSmF4N2lmRzRNTlY3RHJpc2ltdm4tNWZX?oc=5",
+    "source": "El Nuevo Herald",
+    "published_at": "2026-12-14T17:51:21+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2sya2JId054dEsxX0J6a3dLTFJlR1NJeU01dXZuUGhDOThBUFRoUXRIYnBPVGtGREpIcVpCQUNDa2NwTXVsbGt5T2ZrYTBlbnZSNm82T1BsMWZEMmdkVnBaSTVHbHRQbE9USWQ1TG5SSUU1SFA0eVJNOTNaS0p0VjZkOVZHcnpndEplOXo2THDSAZABQVVfeXFMTVM5REw2LUFINkZNcVFvaTVNTElDWG1ueE93eHRiY2l2VnRZT1JOeExtaERCZEJOV2hoTGh1dWZ6TDBXUnY0REY5ay15a05ENnp4TXE1cmsyZnJNaktlVVdxWS1wVmJaZVlYc3psaGRfUDBJSHhKaVVuSmF4N2lmRzRNTlY3RHJpc2ltdm4tNWZX?oc=5\" target=\"_blank\">Ola de violencia en Colombia deja 19 muertos, entre ellos militares y civiles</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Nuevo Herald</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Una ola de violencia en Colombia ha provocado la muerte de al menos 19 personas, entre las que se encuentran tanto civiles como efectivos militares. El recrudecimiento del conflicto representa un fuerte desafío para la estrategia de seguridad e implementación de paz del gobierno colombiano. Las autoridades hacen frente a este grave deterioro del orden público en el país.",
+      "topics": [
+        "seguridad",
+        "conflicto armado",
+        "orden público"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Administración Trump elogió decisión de Colombia de romper relaciones con Cuba y Nicaragua - Zona Cero",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGFGQ2g4UjAxek52NDI0bXBTRlF2dUlOaXNJenRjMnZXTW9waEtKV2oyZDJGQUlqdE02Nk5LN29YQnNvYXlIai04aG0wSjF1Rmt3Q0prdnVndm9WbDlEcXpkX0d4eXR2YlhUeVhMZ09CbTlhWkJJNkdscldvSm0taXNkY1JGUHItWW1jamlQbHllMnNBMV9uZjNNc0Jpb2NadFA3WlBBXy1WdldnYlBJRGIwYkFvR1E?oc=5",
+    "source": "Zona Cero",
+    "published_at": "2026-12-15T22:53:00+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGFGQ2g4UjAxek52NDI0bXBTRlF2dUlOaXNJenRjMnZXTW9waEtKV2oyZDJGQUlqdE02Nk5LN29YQnNvYXlIai04aG0wSjF1Rmt3Q0prdnVndm9WbDlEcXpkX0d4eXR2YlhUeVhMZ09CbTlhWkJJNkdscldvSm0taXNkY1JGUHItWW1jamlQbHllMnNBMV9uZjNNc0Jpb2NadFA3WlBBXy1WdldnYlBJRGIwYkFvR1E?oc=5\" target=\"_blank\">Administración Trump elogió decisión de Colombia de romper relaciones con Cuba y Nicaragua</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Zona Cero</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "La administración del presidente estadounidense Donald Trump elogió la decisión del gobierno de Colombia de romper relaciones diplomáticas con Cuba y Nicaragua. El anuncio marca un importante giro en la política exterior y las relaciones internacionales del país suramericano.",
+      "topics": [
+        "política exterior",
+        "relaciones internacionales",
+        "diplomacia"
+      ],
+      "sentiment": "positivo"
+    }
+  },
+  {
+    "title": "Se consuma la infamia. El nuevo presidente de Colombia rompe relaciones con Cuba - Ministerio de Relaciones Exteriores de Cuba",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1l1UHl4YXlITVNKTmxMZ3VLcExUdDlDM00ydDBvN1Y5eHpVd0VSSmlQR3E3RkkzQzhMTWxXYUtyeFNNcWNIOURPMnVvNlk0NHJZSk03UUp3OUxoVGgwN2hHYlU3alBpNlh4ZnZoMzRNUk5pZUQ2NTA2b01GZ0djZU1DRlo4U1hHc1pMM1JLd1c2Z2NXdnZRVlJFdGswRl9HczhtZUNWZEdJNTlBd2FobEIwTXpJNl9LR0JFNmpieDRkQQ?oc=5",
+    "source": "Ministerio de Relaciones Exteriores de Cuba",
+    "published_at": "2026-12-14T23:00:00+00:00",
+    "fetched_query": "Colombia president",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1l1UHl4YXlITVNKTmxMZ3VLcExUdDlDM00ydDBvN1Y5eHpVd0VSSmlQR3E3RkkzQzhMTWxXYUtyeFNNcWNIOURPMnVvNlk0NHJZSk03UUp3OUxoVGgwN2hHYlU3alBpNlh4ZnZoMzRNUk5pZUQ2NTA2b01GZ0djZU1DRlo4U1hHc1pMM1JLd1c2Z2NXdnZRVlJFdGswRl9HczhtZUNWZEdJNTlBd2FobEIwTXpJNl9LR0JFNmpieDRkQQ?oc=5\" target=\"_blank\">Se consuma la infamia. El nuevo presidente de Colombia rompe relaciones con Cuba</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ministerio de Relaciones Exteriores de Cuba</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Ministerio de Relaciones Exteriores de Cuba rechazó la decisión del nuevo presidente de Colombia de romper relaciones diplomáticas con la isla. La cancillería cubana calificó la medida adoptada por el gobierno colombiano como una infamia.",
+      "topics": [
+        "relaciones internacionales",
+        "política exterior",
+        "diplomacia"
+      ],
+      "sentiment": "negativo"
+    }
+  },
+  {
+    "title": "Colombia fortalece su presencia en Oriente Medio con la posesión de su nuevo embajador en Qatar - Ministerio de Relaciones Exteriores de Colombia",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONmhEREdUWlMzbF9qZFN6S1JSQzNFbnBhTUtTcW81MFpueXQ2TWhFZ3VDbmpFc1Npek1NcDdScWpqa1g2VFR4Z0lpNC1Pa3NDRXBpYnFMSzJtWS1IYVRZVmJyamZTX2pSQmpzaUQtcEhadWpiNHNwM3FiTy0tWHNKTmotMUdjQlRZV0JBUFRKX2lCbm9sREhBckl1NDdoLWljeVJuR2E5WTRwdmZpLWVlMEpnQ3Jid2JBT0kyblRpNURqck1CU1U5QWY3NGMyRG95Y1NHaUdCMnlpYkhpWkhYWEU0bDY?oc=5",
+    "source": "Ministerio de Relaciones Exteriores de Colombia",
+    "published_at": "2026-12-16T20:19:07+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxONmhEREdUWlMzbF9qZFN6S1JSQzNFbnBhTUtTcW81MFpueXQ2TWhFZ3VDbmpFc1Npek1NcDdScWpqa1g2VFR4Z0lpNC1Pa3NDRXBpYnFMSzJtWS1IYVRZVmJyamZTX2pSQmpzaUQtcEhadWpiNHNwM3FiTy0tWHNKTmotMUdjQlRZV0JBUFRKX2lCbm9sREhBckl1NDdoLWljeVJuR2E5WTRwdmZpLWVlMEpnQ3Jid2JBT0kyblRpNURqck1CU1U5QWY3NGMyRG95Y1NHaUdCMnlpYkhpWkhYWEU0bDY?oc=5\" target=\"_blank\">Colombia fortalece su presencia en Oriente Medio con la posesión de su nuevo embajador en Qatar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ministerio de Relaciones Exteriores de Colombia</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El gobierno de Colombia formalizó la posesión de su nuevo embajador en Qatar. Esta medida busca fortalecer la presencia diplomática y las relaciones bilaterales del país en Oriente Medio.",
+      "topics": [
+        "relaciones exteriores",
+        "diplomacia"
+      ],
+      "sentiment": "positivo"
+    }
+  },
+  {
+    "title": "Minvivienda asegura recursos por más de $49 mil millones para construir 100 viviendas a familias afectadas por el huracán Iota en Providencia y Santa Catalina - Minvivienda",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcHBmZDROMHhjWVk0MmtwdkY4cmh3WmNNX0FxZ052NzJwS0RzaE1NdWtaU0h3b25rQjlodzJ4OGZsMTR0Z011ZHBud0JKM1Rrdmpwdkx5bHhDR3R0N2RxNWZXVER0MFRnR3hmc3gxN2xfVjV1emN1WGExWkljUWFXZU1tQUhic2xUemNwLW1GRHJlbUVXZ2hhaEdYY3pKbld5TzFFOGl1SmZtbFI3UUM2MngyLS1qNXBWTUVEdzZwTXBEdE9wVnBXWjI3S0s3SS0tc1ZmQkJNZW5TVUJPWlBDWnI4YS0weFpja0g2TU5BQThEOU04VDBtUHlKTEcxZlN0TkZUR09sQmcyOHJ0U2tNemxLS1pLdXBuRlE1YQ?oc=5",
+    "source": "Minvivienda",
+    "published_at": "2026-12-16T20:03:45+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxNcHBmZDROMHhjWVk0MmtwdkY4cmh3WmNNX0FxZ052NzJwS0RzaE1NdWtaU0h3b25rQjlodzJ4OGZsMTR0Z011ZHBud0JKM1Rrdmpwdkx5bHhDR3R0N2RxNWZXVER0MFRnR3hmc3gxN2xfVjV1emN1WGExWkljUWFXZU1tQUhic2xUemNwLW1GRHJlbUVXZ2hhaEdYY3pKbld5TzFFOGl1SmZtbFI3UUM2MngyLS1qNXBWTUVEdzZwTXBEdE9wVnBXWjI3S0s3SS0tc1ZmQkJNZW5TVUJPWlBDWnI4YS0weFpja0g2TU5BQThEOU04VDBtUHlKTEcxZlN0TkZUR09sQmcyOHJ0U2tNemxLS1pLdXBuRlE1YQ?oc=5\" target=\"_blank\">Minvivienda asegura recursos por más de $49 mil millones para construir 100 viviendas a familias afectadas por el huracán Iota en Providencia y Santa Catalina</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Minvivienda</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Ministerio de Vivienda de Colombia aseguró más de $49.000 millones para la construcción de 100 viviendas en Providencia y Santa Catalina. La iniciativa busca beneficiar a las familias damnificadas por el paso del huracán Iota en la región insular.",
+      "topics": [
+        "vivienda",
+        "infraestructura",
+        "gobierno",
+        "desastres naturales"
+      ],
+      "sentiment": "positivo"
+    }
+  },
+  {
+    "title": "Cuánto aumentó el salario mínimo en Colombia en los últimos 10 años: gobierno que más lo incrementó - Caracol Radio",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajJvMFBhZnZUS3NvNWg0bEV2OFJVVkVWQWFLaVYtRloyNlQwclp4RkZzN0p2QXJQa1hOZnN5b2szZ0h2SkxPd2xlUDdiT1dhQVdnbGZiOTNsd0VCU25jYUJOOFE5bjNVUEJERlZnV2E4RnhXVk90OHQ2SGRqcnQyUUZLb2wtTGc1anRHd2FnRnU3ZC05MzM5YThnNVkyVkJsYlh6WVVvejFnN1V1OTZFdURZU25NZ2UxZVRxd1Q2bUpIQUNGaWF1TmQ0NE5Ed9IB4gFBVV95cUxPRGlFZFliWU1CUFlueEdId1daaDk0OWZraDVTbXVYaFdKNXhnRWEwUmpvdUs0X2tTcnMxODJyanRISTZDX0ZPb1AxNFpnQ3BWQm9VTlpQMzJxU1BTRTkxX1d5ejkyZHlXVW5yaEl4RDJPWjh1OU4zUzBDS2dTYnVKSEJnM1dicW8wd0NGUHZnQnlCU0Q5ZWhsYTZ1QktQRERHeWFDMGwzNDNOd1RfY2lBYmhZUi1LVmptV2tkamk5UHNpTzlVTkpnTWZXUHMwdldvcmZ4cF9EU1VWcnlFeFN1SGNn?oc=5",
+    "source": "Caracol Radio",
+    "published_at": "2026-12-15T23:41:35+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPajJvMFBhZnZUS3NvNWg0bEV2OFJVVkVWQWFLaVYtRloyNlQwclp4RkZzN0p2QXJQa1hOZnN5b2szZ0h2SkxPd2xlUDdiT1dhQVdnbGZiOTNsd0VCU25jYUJOOFE5bjNVUEJERlZnV2E4RnhXVk90OHQ2SGRqcnQyUUZLb2wtTGc1anRHd2FnRnU3ZC05MzM5YThnNVkyVkJsYlh6WVVvejFnN1V1OTZFdURZU25NZ2UxZVRxd1Q2bUpIQUNGaWF1TmQ0NE5Ed9IB4gFBVV95cUxPRGlFZFliWU1CUFlueEdId1daaDk0OWZraDVTbXVYaFdKNXhnRWEwUmpvdUs0X2tTcnMxODJyanRISTZDX0ZPb1AxNFpnQ3BWQm9VTlpQMzJxU1BTRTkxX1d5ejkyZHlXVW5yaEl4RDJPWjh1OU4zUzBDS2dTYnVKSEJnM1dicW8wd0NGUHZnQnlCU0Q5ZWhsYTZ1QktQRERHeWFDMGwzNDNOd1RfY2lBYmhZUi1LVmptV2tkamk5UHNpTzlVTkpnTWZXUHMwdldvcmZ4cF9EU1VWcnlFeFN1SGNn?oc=5\" target=\"_blank\">Cuánto aumentó el salario mínimo en Colombia en los últimos 10 años: gobierno que más lo incrementó</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Caracol Radio</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "Un análisis repasa la evolución del salario mínimo en Colombia durante los últimos diez años. El informe compara los incrementos decretados por los diferentes gobiernos para identificar cuál administración otorgó el mayor aumento. El balance permite observar las variaciones en las políticas salariales del país a lo largo de la última década.",
+      "topics": [
+        "economía",
+        "salario mínimo",
+        "gobierno"
+      ],
+      "sentiment": "neutral"
+    }
+  },
+  {
+    "title": "Gobierno convoca a sesiones extras para impulsar la Ley de Rescate Económico - Crónica del Quindio",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNenUySnM0M3hvazUzbzRadDhkdFVkY0R6ZjY0V0dwVC1IN3o1dzNUVzZNOFJwd2l1aFhFTnRhM0ZsQzdORG5OVWFZNjNnUThBRlVmTmxraU1jWVRRbDhKNVE5ZlEtUVpVUm1Kd09ic2IwTlRES21GSzc1Qzlwb3Y4TTVzR3pmZjJZM0gtZnBQYUptLUZoUVRhbUpXbUJmamRtaGE3QUp4MVhpZV81dXN5OEk4UEdNSnJsaVZUeUNlSnZxRlRxdlE?oc=5",
+    "source": "Crónica del Quindio",
+    "published_at": "2026-12-16T16:23:44+00:00",
+    "fetched_query": "gobierno Colombia",
+    "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNenUySnM0M3hvazUzbzRadDhkdFVkY0R6ZjY0V0dwVC1IN3o1dzNUVzZNOFJwd2l1aFhFTnRhM0ZsQzdORG5OVWFZNjNnUThBRlVmTmxraU1jWVRRbDhKNVE5ZlEtUVpVUm1Kd09ic2IwTlRES21GSzc1Qzlwb3Y4TTVzR3pmZjJZM0gtZnBQYUptLUZoUVRhbUpXbUJmamRtaGE3QUp4MVhpZV81dXN5OEk4UEdNSnJsaVZUeUNlSnZxRlRxdlE?oc=5\" target=\"_blank\">Gobierno convoca a sesiones extras para impulsar la Ley de Rescate Económico</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crónica del Quindio</font>",
+    "analysis": {
+      "relevant": true,
+      "summary_es": "El Gobierno de Colombia convocó al Congreso a sesiones extraordinarias con el objetivo de impulsar la aprobación de la Ley de Rescate Económico. La iniciativa busca acelerar el debate de medidas legislativas orientadas a la reactivación económica del país.",
+      "topics": [
+        "economía",
+        "política",
+        "congreso"
+      ],
+      "sentiment": "neutral"
+    }
   }
 ]

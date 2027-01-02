@@ -178,6 +178,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 3. Medallion Layer Visualizer
     if (medallionContainer) renderMedallionGrid(proj.medallion);
+    const medallionSummary = document.getElementById("medallion-summary");
+    if (medallionSummary && proj.medallion && proj.medallion.summary) medallionSummary.textContent = proj.medallion.summary;
 
     // 4. Code Inspector
     if (codeTabsContainer && codeContent) renderCodeInspector(proj.codeSnippets);

@@ -26,8 +26,8 @@
   <link rel="stylesheet" href="styles.css?v=2.7">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <script src="reports_config.js?v=2.7"></script>
-  <script src="app.js?v=2.7" defer></script>
+  <script src="reports_config.js?v=2.8"></script>
+  <script src="app.js?v=2.8" defer></script>
   <script src="three_hero.js?v=2.7" defer></script>
 </head>
 <body>
@@ -282,8 +282,8 @@
     <!-- Medallion Architecture Inspector -->
     <section class="section-card">
       <h2 class="section-title">🏛️ Medallion Lakehouse Architecture (Bronze ➔ Silver ➔ Gold)</h2>
-      <p style="color: var(--text-muted); margin-bottom: 20px;">
-        100% operational fidelity raw tables ingested from PostgreSQL, transformed via PySpark Delta Lake tables, and served as a Star Schema Data Warehouse.
+      <p id="medallion-summary" style="color: var(--text-muted); margin-bottom: 20px;">
+        Raw data is ingested, cleaned and modeled for reporting across three layers.
       </p>
       
       <div id="medallion-container" class="medallion-grid">

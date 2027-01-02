@@ -57,6 +57,7 @@ const PORTFOLIO_DATA = {
         ]
       },
       medallion: {
+        summary: "Building permits and business licenses ingested from the Seattle Open Data API, cleaned with Dataflow Gen2, and served as a star schema across two Lakehouse data marts.",
         bronze: {
           name: "LH_Seattle_Raw_Ingestion (Socrata API)",
           type: "Raw Ingestion (Dataflow Gen2 / REST)",
@@ -333,6 +334,7 @@ relationship 41655be2-4dc2-4876-b638-34857b28246e
         ]
       },
       medallion: {
+        summary: "Raw tables ingested from PostgreSQL, transformed with PySpark into Delta Lake tables, and served as a star schema data warehouse.",
         bronze: {
           name: "lh_velykapet_bronze_dev",
           type: "Raw Ingestion (Parquet / Delta)",
@@ -573,6 +575,7 @@ def build_kpi_whatsapp_conversion():
         ]
       },
       medallion: {
+        summary: "Monthly GEIH survey microdata files from DANE, standardized with PySpark into Delta Lake tables, and served as a star schema for Direct Lake reporting.",
         bronze: {
           name: "dane_bronze_lh",
           type: "Raw Ingestion (OneLake Shortcuts)",
@@ -802,6 +805,7 @@ df_monthly.write.format("delta").mode("overwrite").saveAsTable("fact_monthly_lab
         ]
       },
       medallion: {
+        summary: "Public contract records ingested from Colombia's open data API (SECOP II), modeled with PySpark as a star schema, and served through four data marts.",
         bronze: {
           name: "datos_abiertos_lh_dev",
           type: "Raw Ingestion (SODA API / REST Extractor)",

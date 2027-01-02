@@ -9,10 +9,10 @@ Bienvenido al monorepositorio principal de **Ingeniería de Datos & Analítica**
 
 | Proyecto | Descripción | Stack Tecnológico | Estado ALM & Deployment |
 | :--- | :--- | :--- | :--- |
-| [**`velykapet_project`**](file:///c:/Users/antoi/Downloads/All_Files/projects/proyectos-data-engineering/velykapet_project/README.md) | Plataforma de Datos E-Commerce & POS con Arquitectura Medallion en Microsoft Fabric (16 Tablas Bronze ➔ Silver ➔ Gold Data Warehouse & Bot de Sales por WhatsApp). | PySpark, Delta Lake, Fabric DataPipelines, Power BI | 🟢 Desplegado en DEV, TEST y PROD via `pl_deployment_velykapet` |
-| [**`dane_employment_project`**](file:///c:/Users/antoi/Downloads/All_Files/projects/proyectos-data-engineering/dane_employment_project/README.md) | Plataforma de Análisis de Mercado Laboral y Empleo en Colombia (2004 - 2026) sobre microdatos oficiales de la GEIH del DANE. | PySpark, Delta Lake, Fabric Medallion, Plotly | 🟢 Desplegado en Fabric & Integrado en Portafolio Hub |
-| [**`DP700-Contoso_Dev`**](file:///c:/Users/antoi/Downloads/All_Files/projects/proyectos-data-engineering/DP700-Contoso_Dev) | Data Warehouse Enterprise con Data Pipelines y Semantic Models en modo Direct Lake para respuesta DAX de <50ms. | Microsoft Fabric, Direct Lake, OneLake, Data Factory | 🟢 Desplegado en Workspace Fabric |
-| [**`portfolio_site`**](file:///c:/Users/antoi/Downloads/All_Files/projects/proyectos-data-engineering/portfolio_site/index.html) | **Recruiter-Facing Static Web Portfolio Hub** (Soporta múltiples reportes Power BI, entornos DEV/PROD e inspector PySpark). | HTML5, CSS3, JavaScript, GitHub Pages | 🌐 En Ejecución Live ([GitHub Pages Link](https://angra8410.github.io/fabric-data-engineering/)) |
+| [**`velykapet_project`**](velykapet_project/README.md) | Plataforma de Datos E-Commerce & POS con Arquitectura Medallion en Microsoft Fabric (16 Tablas Bronze ➔ Silver ➔ Gold Data Warehouse & Bot de Sales por WhatsApp). | PySpark, Delta Lake, Fabric DataPipelines, Power BI | 🟢 Desplegado en DEV, TEST y PROD via `pl_deployment_velykapet` |
+| [**`dane_employment_project`**](dane_employment_project/README.md) | Plataforma de Análisis de Mercado Laboral y Empleo en Colombia (2004 - 2026) sobre microdatos oficiales de la GEIH del DANE. | PySpark, Delta Lake, Fabric Medallion, Plotly | 🟢 Desplegado en Fabric & Integrado en Portafolio Hub |
+| [**`DP700-Contoso_Dev`**](DP700-Contoso_Dev) | Data Warehouse Enterprise con Data Pipelines y Semantic Models en modo Direct Lake para respuesta DAX de <50ms. | Microsoft Fabric, Direct Lake, OneLake, Data Factory | 🟢 Desplegado en Workspace Fabric |
+| [**`portfolio_site`**](portfolio_site/index.html) | **Recruiter-Facing Static Web Portfolio Hub** (Soporta múltiples reportes Power BI, entornos DEV/PROD e inspector PySpark). | HTML5, CSS3, JavaScript, GitHub Pages | 🌐 En Ejecución Live ([GitHub Pages Link](https://angra8410.github.io/fabric-data-engineering/)) |
 
 ---
 
@@ -23,7 +23,7 @@ Bienvenido al monorepositorio principal de **Ingeniería de Datos & Analítica**
 
 ### ⚡ Características Principales del Web Portfolio:
 1. **Sub-second Load**: Carga instantánea desde CDN global de GitHub Pages sin esperas de 10-30s.
-2. **Multi-Report Power BI Hub**: Selector dinámico para alojar **múltiples reportes** por proyecto desde [`portfolio_site/reports_config.js`](file:///c:/Users/antoi/Downloads/All_Files/projects/proyectos-data-engineering/portfolio_site/reports_config.js).
+2. **Multi-Report Power BI Hub**: Selector dinámico para alojar **múltiples reportes** por proyecto desde [`portfolio_site/reports_config.js`](portfolio_site/reports_config.js).
 3. **Inspector de Código PySpark**: Visualizador interactivo de notebooks reales de Fabric (`nb_velykapet_master_medallion`, etc.).
 4. **Visualizador Medallion**: Inspección detallada de tablas Bronze (🟤), Silver (⚪) y Gold (🟡).
 5. **Selector DEV / PROD**: Botón de alternancia en cabecera para previsualizar endpoints de desarrollo y producción.
